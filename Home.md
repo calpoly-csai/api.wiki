@@ -1,1 +1,1 @@
-Welcome to the `api` wiki!
+# [Click Here to go to the main CSAI Wiki page](https://github.com/calpoly-csai/wiki/wiki)
